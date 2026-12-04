@@ -20,7 +20,7 @@ Alert → get the traffic inventory → sort by byte volume → isolate the outl
 
 ## Queries
 
-See `queries.txt`.
+See [the Wireshark workflow and stream reference](queries.txt).
 
 ## Findings
 
@@ -44,7 +44,7 @@ The evidence supports a **suspicious** large-volume outbound transfer consistent
 - Isolating a specific TCP stream for focused inspection
 - Extracting network indicators from packet data
 - Distinguishing what a capture can and cannot confirm when traffic is encrypted
-- Severity assessment and escalation handoff
+- Escalation rationale and evidence required for severity assignment
 
 ## MITRE ATT&CK
 
